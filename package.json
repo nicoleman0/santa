@@ -1,0 +1,26 @@
+{
+  "name": "santa-cli",
+  "version": "0.1.0",
+  "description": "A cute Christmas-themed CLI where Santa asks your name and greets you in festive ways.",
+  "type": "module",
+  "bin": {
+    "santa": "bin/santa.mjs"
+  },
+  "scripts": {
+    "start": "node bin/santa.mjs"
+  },
+  "keywords": ["cli", "christmas", "santa", "holiday", "terminal"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "boxen": "^7.1.1",
+    "chalk": "^5.3.0",
+    "figlet": "^1.6.0",
+    "gradient-string": "^2.0.2",
+    "inquirer": "^9.2.12",
+    "ora": "^7.0.1"
+  }
+}
